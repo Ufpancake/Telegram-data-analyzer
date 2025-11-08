@@ -1,0 +1,14 @@
+# .dockerignore
+
+# Виртуальное окружение
+.venv/
+
+# Docker не должен копировать файл с ТГ токеном!
+.env
+
+# Кеш Python
+__pycache__/
+*.pyc
+
+# Папки для временных файлов Telegram
+temp_files/
